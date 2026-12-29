@@ -1,0 +1,201 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,40.14
+2,Desktop Computer,Electronics,317.4
+3,Rice,Food,118.33
+4,Cotton T-Shirt,Clothing,453.18
+5,Polo Shirt,Clothing,430.52
+6,Formal Shirt,Clothing,40.07
+7,Smartphone,Electronics,122.81
+8,Digital Thermometer,Medical,336.14
+9,Tablet,Electronics,111.05
+10,Blood Pressure Monitor,Medical,70.49
+11,Office Chair,Furniture,468.08
+12,Monitor,Electronics,287.67
+13,Keyboard,Electronics,238.97
+14,Wireless Mouse,Electronics,393.39
+15,Casual Shirt,Clothing,404.71
+16,Denim Jeans,Clothing,99.25
+17,Pulse Oximeter,Medical,52.98
+18,Stethoscope,Medical,218.37
+19,Printer,Electronics,214.67
+20,Digital Weighing Scale,Medical,236.18
+21,Cotton Trousers,Clothing,365.89
+22,Glucose Meter,Medical,338.32
+23,Ergonomic Chair,Furniture,492.16
+24,Chinos,Clothing,53.72
+25,Dining Chair,Furniture,204.3
+26,Glucose Test Strips,Medical,172.95
+27,Wheat Flour,Food,431.53
+28,Scanner,Electronics,128.08
+29,Shorts,Clothing,99.15
+30,Study Table,Furniture,227.06
+31,Sugar,Food,213.83
+32,Salt,Food,142.88
+33,Winter Jacket,Clothing,128.65
+34,Raincoat,Clothing,462.02
+35,Cooking Oil,Food,224.35
+36,Webcam,Electronics,431.37
+37,Headphones,Electronics,277.41
+38,Office Desk,Furniture,30.04
+39,Bluetooth Speaker,Electronics,499.64
+40,Pasta,Food,418.83
+41,Noodles,Food,484.65
+42,Surgical Mask,Medical,463.55
+43,Oats,Food,425.1
+44,USB Flash Drive,Electronics,87.32
+45,Dining Table,Furniture,245.39
+46,Nitrile Gloves,Medical,110.8
+47,External Hard Drive,Electronics,203.51
+48,Coffee Table,Furniture,34.02
+49,SSD Drive,Electronics,192.59
+50,Disposable Syringe,Medical,492.73
+51,Cornflakes,Food,136.28
+52,IV Cannula,Medical,393.11
+53,Tea,Food,230.23
+54,Medical Cotton,Medical,214.39
+55,Hoodie,Clothing,478.87
+56,Router,Electronics,497.73
+57,Wi-Fi Adapter,Electronics,280.11
+58,Sweatshirt,Clothing,360.61
+59,Coffee,Food,81.62
+60,Power Bank,Electronics,151.87
+61,Cardigan,Clothing,484.51
+62,Smartwatch,Electronics,291.69
+63,Bed Frame,Furniture,273.39
+64,Milk Powder,Food,375.25
+65,Single Bed,Furniture,33.3
+66,Bottled Water,Food,294.17
+67,Wool Sweater,Clothing,253.91
+68,Orange Juice,Food,427.1
+69,Apple Juice,Food,82.93
+70,Dress,Clothing,480.59
+71,Tomato Sauce,Food,44.66
+72,Digital Camera,Electronics,96.98
+73,Sterile Gauze,Medical,299.54
+74,Skirt,Clothing,339.23
+75,Adhesive Bandage,Medical,121.43
+76,Leggings,Clothing,64.34
+77,Track Pants,Clothing,445.69
+78,Double Bed,Furniture,126.88
+79,Wardrobe,Furniture,299.29
+80,Ketchup,Food,311.59
+81,First Aid Kit,Medical,212.52
+82,Sportswear Set,Clothing,293.92
+83,Mayonnaise,Food,263.78
+84,Projector,Electronics,467.68
+85,Blazer,Clothing,106.11
+86,Microphone,Electronics,359.51
+87,Canned Beans,Food,123.15
+88,Bookshelf,Furniture,200.91
+89,Canned Corn,Food,337.49
+90,Gaming Console,Electronics,153.5
+91,Suit Jacket,Clothing,161.51
+92,Antiseptic Solution,Medical,377.17
+93,Green Peas,Food,40.91
+94,Socks,Clothing,231.85
+95,Filing Cabinet,Furniture,499.23
+96,Storage Cabinet,Furniture,498.07
+97,TV Stand,Furniture,41.26
+98,Ankle Socks,Clothing,110.51
+99,Lentils,Food,136.27
+100,Running Shoes,Clothing,466.96
+101,Formal Shoes,Clothing,441.03
+102,Hand Sanitizer,Medical,440.24
+103,Infrared Thermometer,Medical,187.92
+104,Chickpeas,Food,83.08
+105,Nebulizer,Medical,417.7
+106,Side Table,Furniture,353.25
+107,Wheelchair,Medical,307.78
+108,Bedside Table,Furniture,493.68
+109,Kidney Beans,Food,328.72
+110,Sandals,Clothing,8.87
+111,Slippers,Clothing,409.47
+112,Walking Stick,Medical,153.19
+113,Sofa,Furniture,333.38
+114,Graphics Card,Electronics,469.77
+115,Motherboard,Electronics,71.47
+116,Computer RAM,Electronics,62.14
+117,Leather Belt,Clothing,57.98
+118,Baseball Cap,Clothing,278.85
+119,Two-Seater Sofa,Furniture,139.81
+120,Crutches,Medical,304.39
+121,Power Supply Unit,Electronics,360.22
+122,Three-Seater Sofa,Furniture,105.78
+123,Recliner Chair,Furniture,318.95
+124,Hospital Bed,Medical,135.67
+125,Dining Set,Furniture,246.82
+126,Examination Table,Medical,453.14
+127,Biscuits,Food,423.82
+128,Medical Scissors,Medical,50.69
+129,Laptop Charger,Electronics,214.67
+130,HDMI Cable,Electronics,141.96
+131,Surgical Forceps,Medical,6.76
+132,Crackers,Food,386.7
+133,Potato Chips,Food,320.37
+134,Ethernet Cable,Electronics,134.67
+135,Chocolate Bar,Food,371.91
+136,Office Workstation,Furniture,278.08
+137,Wool Scarf,Clothing,216.71
+138,Conference Table,Furniture,9.79
+139,Mechanical Keyboard,Electronics,42.25
+140,Breakfast Cereal,Food,442.14
+141,Oxygen Mask,Medical,452.44
+142,Gloves,Clothing,275.07
+143,Oxygen Cylinder,Medical,418.12
+144,Computer Mouse Pad,Electronics,293.34
+145,Peanut Butter,Food,78.31
+146,Face Shield,Medical,68.09
+147,Protective Gown,Medical,157.59
+148,Cotton Dress,Clothing,450.0
+149,Denim Jacket,Clothing,399.08
+150,Honey,Food,431.05
+151,Sleepwear Set,Clothing,449.97
+152,Specimen Container,Medical,108.99
+153,Urine Test Strips,Medical,128.52
+154,Laser Printer,Electronics,55.88
+155,ECG Electrodes,Medical,391.16
+156,Jam,Food,442.65
+157,Reception Desk,Furniture,206.16
+158,Ink Cartridge,Electronics,312.23
+159,Surge Protector,Electronics,81.5
+160,Coconut Milk,Food,465.29
+161,Vinegar,Food,432.98
+162,Sports Bra,Clothing,488.22
+163,UPS Battery,Electronics,406.33
+164,Innerwear Set,Clothing,441.3
+165,Surgical Tape,Medical,17.27
+166,Television,Electronics,369.6
+167,Soundbar,Electronics,169.43
+168,Drawer Unit,Furniture,465.75
+169,Portable SSD,Electronics,402.11
+170,Disposable Cap,Medical,432.71
+171,Kids T-Shirt,Clothing,406.32
+172,Kids Jeans,Clothing,137.07
+173,Shoe Rack,Furniture,394.75
+174,Shoe Covers,Medical,58.51
+175,School Uniform,Clothing,436.72
+176,Spice Mix,Food,430.0
+177,Medical Waste Bag,Medical,115.1
+178,Kidney Tray,Medical,409.21
+179,Wall Shelf,Furniture,232.85
+180,Workwear Shirt,Clothing,156.07
+181,Dressing Pack,Medical,398.7
+182,Safety Vest,Clothing,117.66
+183,Black Pepper,Food,16.71
+184,Folding Table,Furniture,100.6
+185,Turmeric Powder,Food,167.49
+186,Plastic Chair,Furniture,432.85
+187,Disposable Apron,Medical,483.61
+188,Bar Stool,Furniture,143.17
+189,Memory Card,Electronics,322.53
+190,Apron,Clothing,202.84
+191,Rain Boots,Clothing,490.67
+192,USB Hub,Electronics,270.43
+193,Red Chilli Powder,Food,469.92
+194,Docking Station,Electronics,62.09
+195,Surgical Blade,Medical,485.35
+196,Tongue Depressor,Medical,93.39
+197,Canvas Shoes,Clothing,481.45
+198,Hot Water Bag,Medical,136.41
+199,Yoga Pants,Clothing,58.66
+200,CPU Processor,Electronics,220.11
